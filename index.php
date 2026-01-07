@@ -9,12 +9,12 @@
 
     <h1>Message Form</h1>
 
-    <form action= "submit.php" method="POST">
+    <form action= "process.php" method="POST">
         <label>Nama :</label>
-        <input type="text" name="nama" required> <br><br>
+        <input type="text" name="name" required> <br><br>
 
         <label>Pesan :</label>
-        <textarea name="pesan" required></textarea> <br><br>
+        <textarea name="message" required></textarea> <br><br>
         
         <label>Email :</label>
         <input name="email" required></input> <br><br>
@@ -25,4 +25,5 @@
         <button type="submit">submit</button>
     </form>
 </body>
+<script src="script.js"></script>
 </html>
